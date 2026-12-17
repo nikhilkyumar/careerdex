@@ -21,7 +21,6 @@ const technical = JetBrains_Mono({
 });
 
 export const metadata: Metadata = {
-  metadataBase: new URL("https://careerdex.in"),
   title: "CareerDex · Job search, in control",
   description: "Track applications, interviews, and follow-ups in one calm workspace.",
   metadataBase: new URL(process.env.NEXT_PUBLIC_SITE_URL || "https://careerdex.in"),
